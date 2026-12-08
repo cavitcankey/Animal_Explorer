@@ -1,0 +1,4 @@
+*.pth binary
+*.bin binary
+*.sqlite3 binary
+*.png binary

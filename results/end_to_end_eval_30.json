@@ -1,0 +1,302 @@
+[
+  {
+    "image": "results/temp_test_images/Butterfly_1.jpg",
+    "true_label": "Butterfly",
+    "predicted_label": "Butterfly",
+    "confidence": 0.9979,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0358
+  },
+  {
+    "image": "results/temp_test_images/Butterfly_2.jpg",
+    "true_label": "Butterfly",
+    "predicted_label": "Butterfly",
+    "confidence": 0.9997,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0395
+  },
+  {
+    "image": "results/temp_test_images/Butterfly_3.jpg",
+    "true_label": "Butterfly",
+    "predicted_label": "Butterfly",
+    "confidence": 0.9975,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0196
+  },
+  {
+    "image": "results/temp_test_images/Cat_1.jpg",
+    "true_label": "Cat",
+    "predicted_label": "Cat",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0179
+  },
+  {
+    "image": "results/temp_test_images/Cat_2.jpg",
+    "true_label": "Cat",
+    "predicted_label": "Cat",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0912
+  },
+  {
+    "image": "results/temp_test_images/Cat_3.jpg",
+    "true_label": "Cat",
+    "predicted_label": "Cat",
+    "confidence": 0.5138,
+    "correct": true,
+    "status": "low_confidence",
+    "retrieved_count": 0,
+    "execution_time_sec": 0.0195
+  },
+  {
+    "image": "results/temp_test_images/Chicken_1.jpg",
+    "true_label": "Chicken",
+    "predicted_label": "Chicken",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0242
+  },
+  {
+    "image": "results/temp_test_images/Chicken_2.jpg",
+    "true_label": "Chicken",
+    "predicted_label": "Chicken",
+    "confidence": 0.9999,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0437
+  },
+  {
+    "image": "results/temp_test_images/Chicken_3.jpg",
+    "true_label": "Chicken",
+    "predicted_label": "Chicken",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0532
+  },
+  {
+    "image": "results/temp_test_images/Cow_1.jpg",
+    "true_label": "Cow",
+    "predicted_label": "Cow",
+    "confidence": 0.9812,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0303
+  },
+  {
+    "image": "results/temp_test_images/Cow_2.jpg",
+    "true_label": "Cow",
+    "predicted_label": "Cow",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0286
+  },
+  {
+    "image": "results/temp_test_images/Cow_3.jpg",
+    "true_label": "Cow",
+    "predicted_label": "Cow",
+    "confidence": 0.8369,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0735
+  },
+  {
+    "image": "results/temp_test_images/Dog_1.jpg",
+    "true_label": "Dog",
+    "predicted_label": "Dog",
+    "confidence": 0.9986,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0186
+  },
+  {
+    "image": "results/temp_test_images/Dog_2.jpg",
+    "true_label": "Dog",
+    "predicted_label": "Dog",
+    "confidence": 0.9998,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0401
+  },
+  {
+    "image": "results/temp_test_images/Dog_3.jpg",
+    "true_label": "Dog",
+    "predicted_label": "Chicken",
+    "confidence": 0.642,
+    "correct": false,
+    "status": "low_confidence",
+    "retrieved_count": 0,
+    "execution_time_sec": 0.0169
+  },
+  {
+    "image": "results/temp_test_images/Elephant_1.jpg",
+    "true_label": "Elephant",
+    "predicted_label": "Elephant",
+    "confidence": 0.9998,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0194
+  },
+  {
+    "image": "results/temp_test_images/Elephant_2.jpg",
+    "true_label": "Elephant",
+    "predicted_label": "Elephant",
+    "confidence": 0.9932,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0303
+  },
+  {
+    "image": "results/temp_test_images/Elephant_3.jpg",
+    "true_label": "Elephant",
+    "predicted_label": "Elephant",
+    "confidence": 0.9808,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0305
+  },
+  {
+    "image": "results/temp_test_images/Horse_1.jpg",
+    "true_label": "Horse",
+    "predicted_label": "Sheep",
+    "confidence": 0.7277,
+    "correct": false,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.038
+  },
+  {
+    "image": "results/temp_test_images/Horse_2.jpg",
+    "true_label": "Horse",
+    "predicted_label": "Horse",
+    "confidence": 0.8205,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0414
+  },
+  {
+    "image": "results/temp_test_images/Horse_3.jpg",
+    "true_label": "Horse",
+    "predicted_label": "Horse",
+    "confidence": 0.9998,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0323
+  },
+  {
+    "image": "results/temp_test_images/Sheep_1.jpg",
+    "true_label": "Sheep",
+    "predicted_label": "Sheep",
+    "confidence": 0.9991,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0288
+  },
+  {
+    "image": "results/temp_test_images/Sheep_2.jpg",
+    "true_label": "Sheep",
+    "predicted_label": "Sheep",
+    "confidence": 0.7155,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0345
+  },
+  {
+    "image": "results/temp_test_images/Sheep_3.jpg",
+    "true_label": "Sheep",
+    "predicted_label": "Sheep",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0267
+  },
+  {
+    "image": "results/temp_test_images/Spider_1.jpg",
+    "true_label": "Spider",
+    "predicted_label": "Spider",
+    "confidence": 0.9999,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0227
+  },
+  {
+    "image": "results/temp_test_images/Spider_2.jpg",
+    "true_label": "Spider",
+    "predicted_label": "Spider",
+    "confidence": 1.0,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0319
+  },
+  {
+    "image": "results/temp_test_images/Spider_3.jpg",
+    "true_label": "Spider",
+    "predicted_label": "Spider",
+    "confidence": 0.9997,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0274
+  },
+  {
+    "image": "results/temp_test_images/Squirrel_1.jpg",
+    "true_label": "Squirrel",
+    "predicted_label": "Squirrel",
+    "confidence": 0.9999,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.03
+  },
+  {
+    "image": "results/temp_test_images/Squirrel_2.jpg",
+    "true_label": "Squirrel",
+    "predicted_label": "Squirrel",
+    "confidence": 0.9962,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0312
+  },
+  {
+    "image": "results/temp_test_images/Squirrel_3.jpg",
+    "true_label": "Squirrel",
+    "predicted_label": "Squirrel",
+    "confidence": 0.9996,
+    "correct": true,
+    "status": "success",
+    "retrieved_count": 6,
+    "execution_time_sec": 0.0289
+  }
+]

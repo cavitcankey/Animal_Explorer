@@ -1,0 +1,13 @@
+torch
+torchvision
+datasets
+scikit-learn
+chromadb
+sentence-transformers
+langgraph
+langchain-core
+langsmith
+python-dotenv
+matplotlib
+seaborn
+pillow

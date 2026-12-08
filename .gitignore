@@ -1,0 +1,27 @@
+# Gizli ortam değişkenleri
+.env
+.env.*
+!.env.example
+
+# Sanal ortam ve önbellekler
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Geçici test görselleri
+results/temp_test_images/
+
+# Yerel belgeler
+*.docx
+*.pdf
+
+# Editör ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

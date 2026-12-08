@@ -1,0 +1,67 @@
+{
+  "test_accuracy": 0.9477,
+  "macro_f1": 0.9408,
+  "total_test_samples": 3534,
+  "per_class": {
+    "Butterfly": {
+      "precision": 0.9701,
+      "recall": 0.9419,
+      "f1_score": 0.9558,
+      "support": 241
+    },
+    "Cat": {
+      "precision": 0.9337,
+      "recall": 0.9389,
+      "f1_score": 0.9363,
+      "support": 180
+    },
+    "Chicken": {
+      "precision": 0.968,
+      "recall": 0.9443,
+      "f1_score": 0.956,
+      "support": 449
+    },
+    "Cow": {
+      "precision": 0.9245,
+      "recall": 0.9074,
+      "f1_score": 0.9159,
+      "support": 270
+    },
+    "Dog": {
+      "precision": 0.9624,
+      "recall": 0.9211,
+      "f1_score": 0.9413,
+      "support": 722
+    },
+    "Elephant": {
+      "precision": 0.9662,
+      "recall": 0.9226,
+      "f1_score": 0.9439,
+      "support": 155
+    },
+    "Horse": {
+      "precision": 0.9667,
+      "recall": 0.9667,
+      "f1_score": 0.9667,
+      "support": 390
+    },
+    "Sheep": {
+      "precision": 0.7927,
+      "recall": 0.9466,
+      "f1_score": 0.8628,
+      "support": 206
+    },
+    "Spider": {
+      "precision": 0.9629,
+      "recall": 0.9969,
+      "f1_score": 0.9796,
+      "support": 651
+    },
+    "Squirrel": {
+      "precision": 0.9551,
+      "recall": 0.9444,
+      "f1_score": 0.9497,
+      "support": 270
+    }
+  }
+}
