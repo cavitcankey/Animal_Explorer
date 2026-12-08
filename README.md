@@ -46,7 +46,7 @@ Grafiğin durumu (`AgentState`) [src/agent.py](src/agent.py) içinde tanımlıd�
 ## Klasör Yapısı
 
 ```text
-animal-explorer/
+Animal_Explorer/
 ├── chroma_db/                  # Kalıcı ChromaDB vektör veritabanı
 ├── knowledge_base/             # 60 kayıtlık JSONL bilgi tabanı (referans)
 ├── models/
@@ -69,6 +69,7 @@ animal-explorer/
 │   ├── train.py                # ResNet18 eğitimi
 │   └── utils.py                # Sınıf adları ve seed ayarı
 ├── .env.example                # Ortam değişkeni şablonu
+├── LICENSE                     # MIT lisansı
 ├── main.py                     # Senaryolar ve uçtan uca test
 └── requirements.txt
 ```
@@ -80,8 +81,8 @@ animal-explorer/
 Python 3.10 veya üzeri gereklidir.
 
 ```bash
-git clone https://github.com/cavitcankey/animal-explorer.git
-cd animal-explorer
+git clone https://github.com/cavitcankey/Animal_Explorer.git
+cd Animal_Explorer
 python -m venv venv
 ```
 
@@ -190,3 +191,7 @@ Veri seti ([Rapidata/Animals-10](https://huggingface.co/datasets/Rapidata/Animal
 - Eşik doğru tahminleri de eleyebilir (`Cat_3`, %51.38).
 - Arama, tahmin edilen etikete göre filtrelendiği için kanıt kontrolü yanlış sınıflandırmayı tespit edemez.
 - Model yalnızca 10 sınıfı tanır; bunların dışındaki görseller de bu sınıflardan birine atanır.
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
